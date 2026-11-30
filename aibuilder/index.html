@@ -79,8 +79,8 @@
 
       <p class="career-group">그 외 실무 프로젝트</p>
       <ul class="career-list">
-        <li class="is-link"><a href="#renewal"><strong>이엔타 사내 업무 시스템 리뉴얼</strong><span class="when">2023.03 – 2023.06<span class="sep" aria-hidden="true">|</span>(주)이엔타</span><p>기존 지출 내역 기반 자동입력으로 월평균 약 300건의 반복 입력 자동화 <span class="arrow" aria-hidden="true">→</span></p></a></li>
         <li class="is-link"><a href="#cbt"><strong>CBT 시험 자동 출제 PoC</strong><span class="when">2025.01 – 2025.03<span class="sep" aria-hidden="true">|</span>(주)이엔타</span><p>규칙 기반 자동 출제와 응시자 균등 배정 <span class="arrow" aria-hidden="true">→</span></p></a></li>
+        <li class="is-link"><a href="#renewal"><strong>이엔타 사내 업무 시스템 리뉴얼</strong><span class="when">2023.03 – 2023.06<span class="sep" aria-hidden="true">|</span>(주)이엔타</span><p>기존 지출 내역 기반 자동입력으로 월평균 약 300건의 반복 입력 자동화 <span class="arrow" aria-hidden="true">→</span></p></a></li>
       </ul>
     </div>
   </section>
@@ -263,54 +263,8 @@
 
     <h3 class="project-group is-dev reveal"><span class="group-label">Other Work · (주)이엔타</span>그 외 실무 프로젝트</h3>
 
-    <!-- 이엔타 사내 업무 시스템 리뉴얼 -->
-    <article class="project cs" id="renewal">
-      <header class="project-head">
-        <p class="project-overline reveal">2023.03 – 2023.06 | (주)이엔타</p>
-        <h3 class="project-title reveal">이엔타 사내 업무 시스템 리뉴얼</h3>
-        <p class="project-desc reveal">사내 업무 시스템을 새로 구축하며 결재, 자산, 근태, 법인카드 등 7개 업무 영역의 설계와 개발을 맡았습니다. 그중 법인카드 지출 자동입력, 법인카드 소지 이력 관리, 레거시 데이터 이관을 중심으로 정리했습니다.</p>
-      </header>
-      <figure class="project-media reveal">
-        <div class="thumbs lead">
-          <button class="zoomable thumb" data-full="../assets/img/renewal_hero.png?v=2"><img src="../assets/img/renewal_hero.png?v=2" width="2880" height="2004" style="aspect-ratio:2880/2004" alt="예시화면 | 법인카드 관리: 카드별 현재 소지자를 바꾸고, 아래에서 카드별 소지 이력을 확인" loading="lazy"><span><i class="kind">예시화면</i><i class="sep" aria-hidden="true">|</i>법인카드 관리</span></button>
-        </div>
-        <div class="thumbs pair doc">
-          <button class="zoomable thumb" data-full="../assets/img/renewal_flow_holder.png"><img src="../assets/img/renewal_flow_holder.png" alt="플로우차트 | 법인카드 소지자 변경 플로우: 소지자를 바꾸면 기존 이력 종료, 새 이력 추가, 현재 소지자 갱신이 이어지는 흐름" loading="lazy"><span><i class="kind">플로우차트</i><i class="sep" aria-hidden="true">|</i>법인카드 소지자 변경 플로우</span></button>
-          <button class="zoomable thumb" data-full="../assets/img/renewal_card_history.png"><img src="../assets/img/renewal_card_history.png" alt="화면기획 | 법인카드 소지 이력 관리: 소지자를 변경하면 이력이 자동으로 기록됨" loading="lazy"><span><i class="kind">화면기획</i><i class="sep" aria-hidden="true">|</i>법인카드 소지 이력 관리</span></button>
-        </div>
-      </figure>
-      <div class="project-text">
-        <ul class="cs-chips reveal"><li>요구사항 구체화</li><li>화면 설계</li><li>개발</li><li>운영</li></ul>
-        <section class="cs-design">
-            <h4><span>01</span>법인카드 지출 자동입력<span class="str-tag">반복 업무 자동화</span></h4>
-            <dl class="case">
-              <dt>문제</dt><dd>카드 사용자가 매달 지출 건마다 계정과목, 내역, 함께 쓴 사람(경비인원)을 직접 입력해야 했습니다.</dd>
-              <dt>설계</dt><dd>기존 지출 내역에서 유사한 기록을 찾아 계정과목, 지출 내역, 경비인원 등의 <strong>입력 후보를 제안</strong>하도록 구현했습니다. 이미 값이 있는 항목은 그대로 두고, <strong>사용자가 직접 수정한 값은 자동입력 대상에서 제외</strong>했습니다.</dd>
-              <dt>결과</dt><dd>월평균 약 300건의 지출 내역에 대한 반복 입력 작업을 자동화했습니다.</dd>
-            </dl>
-          </section>
-          <section class="cs-design">
-            <h4><span>02</span>법인카드 소지 이력 관리<span class="str-tag">데이터 구조·이력 관리</span></h4>
-            <dl class="case">
-              <dt>문제</dt><dd>카드를 누가 언제부터 사용했는지 기록이 없어 과거 지출의 실사용자를 확인하기 어려웠습니다.</dd>
-              <dt>설계</dt><dd>소지자를 변경하면 <strong>기존 이력 종료 → 새 이력 추가 → 현재 소지자 갱신</strong>이 한 번에 처리되도록 했습니다. 같은 사람이 카드를 다시 받아도 별도 이력으로 남기고, 분실, 퇴사 등 종료 사유도 함께 기록합니다.</dd>
-              <dt>결과</dt><dd>카드별 사용 기간을 이력으로 추적해, 과거 지출의 실제 사용자를 확인할 수 있게 되었습니다. <span class="see-img">↳ 예시화면, 플로우차트, 화면기획</span></dd>
-            </dl>
-          </section>
-          <section class="cs-design">
-            <h4><span>03</span>기존 데이터 통합 및 정합성 검증</h4>
-            <dl class="case">
-              <dt>문제</dt><dd>지출 유형별로 세 곳에 흩어져 있던 경비인원 기록을 새 구조로 합쳐야 했습니다.</dd>
-              <dt>설계</dt><dd>구·신 코드 매핑 기준을 세우고, 이관 전후 <strong>건수를 대조</strong>해 누락 건을 원인별로 보정했습니다.</dd>
-              <dt>결과</dt><dd>5개 영역의 데이터를 새 시스템으로 옮겼고, 지출 기록을 한 화면에서 조회할 수 있게 했습니다.</dd>
-            </dl>
-          </section>
-        <ul class="tech-list reveal"><li>Oracle PL/SQL</li><li>WebSquare</li><li>Java(Spring)</li><li>JavaScript</li></ul>
-      </div>
-    </article>
-
     <!-- CBT 시험 자동 출제 PoC -->
-    <article class="project cs is-reverse" id="cbt">
+    <article class="project cs" id="cbt">
       <header class="project-head">
         <p class="project-overline reveal">2025.01 – 2025.03 | (주)이엔타</p>
         <h3 class="project-title reveal">CBT 시험 자동 출제 PoC</h3>
@@ -352,6 +306,52 @@
               <dt>문제</dt><dd>시험지 유형마다 문항 구성이 달라야 하고 응시자를 유형별로 고르게 나눠야 했습니다. 출제를 다시 실행하면 시험지가 중복으로 만들어질 위험도 있었습니다.</dd>
               <dt>설계</dt><dd>문항, 보기, 유형 순서를 무작위로 구성한 뒤 응시자에게 순차 배정했습니다. 출제를 다시 실행해도 <strong>중복 결과가 생기지 않도록</strong> 하고, 출제 가능한 시험 상태에서만 실행되도록 조건을 정했습니다. 다른 사업장과 추가 접수자에도 같은 출제 규칙을 적용했습니다.</dd>
               <dt>결과</dt><dd>유형별 응시 인원 차이가 최대 1명 이내로 유지되고, 재실행해도 데이터가 어긋나지 않습니다. <span class="see-img">↳ 예시화면 | 출제와 배정 현황, 화면기획 | 출제와 배정 현황</span></dd>
+            </dl>
+          </section>
+        <ul class="tech-list reveal"><li>Oracle PL/SQL</li><li>WebSquare</li><li>Java(Spring)</li><li>JavaScript</li></ul>
+      </div>
+    </article>
+
+    <!-- 이엔타 사내 업무 시스템 리뉴얼 -->
+    <article class="project cs is-reverse" id="renewal">
+      <header class="project-head">
+        <p class="project-overline reveal">2023.03 – 2023.06 | (주)이엔타</p>
+        <h3 class="project-title reveal">이엔타 사내 업무 시스템 리뉴얼</h3>
+        <p class="project-desc reveal">사내 업무 시스템을 새로 구축하며 결재, 자산, 근태, 법인카드 등 7개 업무 영역의 설계와 개발을 맡았습니다. 그중 법인카드 지출 자동입력, 법인카드 소지 이력 관리, 레거시 데이터 이관을 중심으로 정리했습니다.</p>
+      </header>
+      <figure class="project-media reveal">
+        <div class="thumbs lead">
+          <button class="zoomable thumb" data-full="../assets/img/renewal_hero.png?v=2"><img src="../assets/img/renewal_hero.png?v=2" width="2880" height="2004" style="aspect-ratio:2880/2004" alt="예시화면 | 법인카드 관리: 카드별 현재 소지자를 바꾸고, 아래에서 카드별 소지 이력을 확인" loading="lazy"><span><i class="kind">예시화면</i><i class="sep" aria-hidden="true">|</i>법인카드 관리</span></button>
+        </div>
+        <div class="thumbs pair doc">
+          <button class="zoomable thumb" data-full="../assets/img/renewal_flow_holder.png"><img src="../assets/img/renewal_flow_holder.png" alt="플로우차트 | 법인카드 소지자 변경 플로우: 소지자를 바꾸면 기존 이력 종료, 새 이력 추가, 현재 소지자 갱신이 이어지는 흐름" loading="lazy"><span><i class="kind">플로우차트</i><i class="sep" aria-hidden="true">|</i>법인카드 소지자 변경 플로우</span></button>
+          <button class="zoomable thumb" data-full="../assets/img/renewal_card_history.png"><img src="../assets/img/renewal_card_history.png" alt="화면기획 | 법인카드 소지 이력 관리: 소지자를 변경하면 이력이 자동으로 기록됨" loading="lazy"><span><i class="kind">화면기획</i><i class="sep" aria-hidden="true">|</i>법인카드 소지 이력 관리</span></button>
+        </div>
+      </figure>
+      <div class="project-text">
+        <ul class="cs-chips reveal"><li>요구사항 구체화</li><li>화면 설계</li><li>개발</li><li>운영</li></ul>
+        <section class="cs-design">
+            <h4><span>01</span>법인카드 지출 자동입력<span class="str-tag">반복 업무 자동화</span></h4>
+            <dl class="case">
+              <dt>문제</dt><dd>카드 사용자가 매달 지출 건마다 계정과목, 내역, 함께 쓴 사람(경비인원)을 직접 입력해야 했습니다.</dd>
+              <dt>설계</dt><dd>기존 지출 내역에서 유사한 기록을 찾아 계정과목, 지출 내역, 경비인원 등의 <strong>입력 후보를 제안</strong>하도록 구현했습니다. 이미 값이 있는 항목은 그대로 두고, <strong>사용자가 직접 수정한 값은 자동입력 대상에서 제외</strong>했습니다.</dd>
+              <dt>결과</dt><dd>월평균 약 300건의 지출 내역에 대한 반복 입력 작업을 자동화했습니다.</dd>
+            </dl>
+          </section>
+          <section class="cs-design">
+            <h4><span>02</span>법인카드 소지 이력 관리<span class="str-tag">데이터 구조·이력 관리</span></h4>
+            <dl class="case">
+              <dt>문제</dt><dd>카드를 누가 언제부터 사용했는지 기록이 없어 과거 지출의 실사용자를 확인하기 어려웠습니다.</dd>
+              <dt>설계</dt><dd>소지자를 변경하면 <strong>기존 이력 종료 → 새 이력 추가 → 현재 소지자 갱신</strong>이 한 번에 처리되도록 했습니다. 같은 사람이 카드를 다시 받아도 별도 이력으로 남기고, 분실, 퇴사 등 종료 사유도 함께 기록합니다.</dd>
+              <dt>결과</dt><dd>카드별 사용 기간을 이력으로 추적해, 과거 지출의 실제 사용자를 확인할 수 있게 되었습니다. <span class="see-img">↳ 예시화면, 플로우차트, 화면기획</span></dd>
+            </dl>
+          </section>
+          <section class="cs-design">
+            <h4><span>03</span>기존 데이터 통합 및 정합성 검증</h4>
+            <dl class="case">
+              <dt>문제</dt><dd>지출 유형별로 세 곳에 흩어져 있던 경비인원 기록을 새 구조로 합쳐야 했습니다.</dd>
+              <dt>설계</dt><dd>구·신 코드 매핑 기준을 세우고, 이관 전후 <strong>건수를 대조</strong>해 누락 건을 원인별로 보정했습니다.</dd>
+              <dt>결과</dt><dd>5개 영역의 데이터를 새 시스템으로 옮겼고, 지출 기록을 한 화면에서 조회할 수 있게 했습니다.</dd>
             </dl>
           </section>
         <ul class="tech-list reveal"><li>Oracle PL/SQL</li><li>WebSquare</li><li>Java(Spring)</li><li>JavaScript</li></ul>
