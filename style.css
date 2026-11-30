@@ -476,7 +476,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
    ========================================================= */
 @media print {
   /* A4 세로. 반응형 규칙은 screen 전용이라 여기만 보면 됨 */
-  @page { size: A4; margin: 14mm 14mm 16mm; }
+  @page { size: A4; margin: 12mm 12mm 12mm; }
   body { font-size: 10pt; color: #222; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .sidebar, .lightbox, .skip-link, .hero-actions, .footer-note, .contact-actions { display: none !important; }
   .main-wrapper { margin: 0; min-height: 0; }
@@ -484,13 +484,13 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   *, *::before, *::after { animation: none !important; transition: none !important; box-shadow: none !important; }
 
   .section { max-width: none; padding: 0; margin: 0 0 9mm; }
-  .section-heading { margin: 0 0 4mm; font-size: 18pt; break-after: avoid; }
+  .section-heading { margin: 0 0 3mm; font-size: 17pt; break-after: avoid; }
   .section-heading::after { width: 100px; }
 
   /* 1쪽: 표지 + Experience */
   .hero-section { display: block; min-height: auto; max-width: none; padding: 0; border-bottom: 1px solid var(--line); }
   .hero-container { grid-template-columns: 1fr 30mm; gap: 10mm; align-items: start; }
-  .hero-name { font-size: 30pt; margin-bottom: 3mm; }
+  .hero-name { font-size: 28pt; margin-bottom: 2mm; }
   .hero-name-en { font-size: 11pt; }
   .hero-title { font-size: 16pt; margin-bottom: 4mm; }
   .hero-description { font-size: 10pt; line-height: 1.7; max-width: none; }
@@ -499,11 +499,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .profile-frame { width: 30mm; max-width: none; } /* 반명함 실물 크기 30×40mm */
   .profile-frame::before { translate: 2mm 2mm; }
   .proj-index { margin-bottom: 0; }
-  .hero-section { padding-bottom: 5mm; margin-bottom: 6mm; }
+  .hero-section { padding-bottom: 4mm; margin-bottom: 5mm; }
   .career-meta { font-size: 9.5pt; padding-bottom: 2.5mm; }
   .career-group { margin: 3.5mm 0 1.5mm; break-after: avoid; }
-  .career-list li { margin-bottom: 1mm; break-inside: avoid; }
-  .career-list li.is-link a { padding: 1.4mm 4mm; }
+  .career-list li { margin-bottom: 0.6mm; break-inside: avoid; }
+  .career-list li.is-link a { padding: 1.1mm 4mm; }
   .career-list strong { font-size: 10pt; }
   .career-list p { margin-top: 0.5mm; font-size: 8.5pt; }
   .career-list .arrow { display: none; }
@@ -511,21 +511,21 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   /* 프로젝트: 왼쪽 이미지 | 오른쪽 사례. 프로젝트 통째가 아니라 작은 단위만 안 잘리게 */
   #projects { break-before: page; }
   /* !important: script.js fitCases()가 창 폭 기준으로 넣는 인라인 grid 값을 덮어씀 */
-  .project, .project.is-reverse { display: grid; grid-template-columns: 66mm 1fr !important; column-gap: 7mm; margin: 0 0 10mm; break-inside: auto; }
-  .project-head { grid-column: 1 / -1; grid-row: 1; margin-bottom: 4mm; max-width: none; break-inside: avoid; break-after: avoid; }
+  .project, .project.is-reverse { display: grid; grid-template-columns: 54mm 1fr !important; column-gap: 6mm; margin: 0 0 10mm; break-inside: auto; }
+  .project-head { grid-column: 1 / -1; grid-row: 1; margin-bottom: 3mm; max-width: none; break-inside: avoid; break-after: avoid; }
   .project-media, .project.is-reverse .project-media { grid-column: 1 !important; grid-row: 2; position: static; max-width: none; margin: 0; }
   .project-text, .project.is-reverse .project-text { grid-column: 2 !important; grid-row: 2; padding: 0; }
-  .project-title { font-size: 17pt; margin: 0 0 2mm; }
-  .project-desc { padding: 3mm 4mm; font-size: 9.5pt; }
+  .project-title { font-size: 16pt; margin: 0 0 1.5mm; }
+  .project-desc { padding: 2.5mm 4mm; font-size: 9.2pt; }
   .cs-chips { margin-bottom: 2.5mm; }
   .cs-chips li { font-size: 8pt; padding: 0.6mm 2.4mm; }
   .case { grid-template-columns: 17mm 1fr; }
-  .case dt, .case dd { padding: 1.6mm 0; font-size: 9.2pt; line-height: 1.55; }
+  .case dt, .case dd { padding: 1mm 0; font-size: 9pt; line-height: 1.5; }
   .case dt { padding-right: 2mm; }
-  .cs-design { padding: 3mm 0; break-inside: avoid; }
-  .points { padding-top: 2.5mm; }
-  .points .tick-list li { font-size: 9.2pt; line-height: 1.55; margin-bottom: 1.4mm; break-inside: avoid; }
-  .tech-list { margin-top: 2.5mm; }
+  .cs-design { padding: 2mm 0; break-inside: avoid; }
+  .points { padding-top: 2mm; }
+  .points .tick-list li { font-size: 9pt; line-height: 1.5; margin-bottom: 1.2mm; break-inside: avoid; }
+  .tech-list { margin-top: 1.5mm; }
 
   .thumbs { gap: 2mm; margin-top: 2mm; }
   .thumb { break-inside: avoid; }
@@ -538,12 +538,13 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .project-links .btn { padding: 1.5mm 3.5mm; font-size: 8.5pt; }
 
   /* 프로젝트는 한 쪽에서 하나씩 시작 (그룹 제목 바로 뒤 첫 프로젝트만 제외) */
-  .project-group { display: block; font-size: 14pt; margin: 0 0 6mm; padding-bottom: 2mm; break-after: avoid; }
+  .project-group { display: block; font-size: 13pt; margin: 0 0 4mm; padding-bottom: 1.5mm; break-after: avoid; }
   .project-group ~ .project { break-before: page; }
   .project-group + .project { break-before: auto; }
   .project-group.is-dev { break-before: page; margin-top: 0; }
   .group-label { display: block; }
 
+  #skills { break-before: page; }
   .skills-grid { gap: 4mm; }
   .skill-category { padding: 4mm; break-inside: avoid; }
   #contact { break-inside: avoid; margin-top: 4mm; padding-top: 4mm; border-top: 1px solid var(--line); }
