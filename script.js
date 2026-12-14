@@ -24,7 +24,7 @@
     });
   });
 
-  // 하위 경로(/pm/)에서도 동작하도록 script.js 위치 기준으로 경로 계산
+  // 하위 경로(/serviceplanner/)에서도 동작하도록 script.js 위치 기준으로 경로 계산
   const base = new URL('.', document.currentScript.src).href;
   fetch(`${base}assets/pdf/latest.json`, { cache: 'no-cache' })
     .then(response => {
