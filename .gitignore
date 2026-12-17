@@ -1,2 +1,15 @@
 node_modules/
+
+# OS
 .DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code 개인 설정
+.claude/settings.local.json
+
+# 로컬 작업 문서 (원고, 링크 메모, Claude 프로젝트용 portfolio.md). 배포하지 않음
+/docs/
+
+# 상세 설계 문서 PDF (사이트 버튼 숨김 상태라 배포하지 않음)
+/assets/docs/
